@@ -10,6 +10,6 @@ I write about customer support and leadership at [briankerr.co](https://brianker
 - [Chasing High CSAT or Customer Success?](https://briankerr.co/2023/12/08/metrics/)
 - [The Problem with Delight](https://briankerr.co/2020/12/11/delight/)
 
-The rest of the time, you can find me running, playing board games, or making [coffee](https://briankerr.co/about/).
+The rest of the time, you can find me running, playing board games, or making [coffee](https://briankerr.co/about/#coffee).
 
 Want to chat? I'm on [LinkedIn](https://www.linkedin.com/in/thebriankerr/).
